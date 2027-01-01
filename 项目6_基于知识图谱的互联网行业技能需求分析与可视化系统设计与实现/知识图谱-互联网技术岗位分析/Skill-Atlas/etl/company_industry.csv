@@ -1,0 +1,469 @@
+﻿公司名,行业键,依据,判断理由,待归类岗位数,样例岗位
+快手,internet,known,短视频平台,246,资金专员
+阿里巴巴,ecom,known,电商平台,246,千问Qwen训练算法-系统协同前沿技术研究-阿里星-阿里巴巴2027届应届生
+字节跳动,internet,known,抖音/TikTok 母公司,54,长春商家BD-万葭灯火-抖音生活服务旗下品牌
+得物App,ecom,known,潮流电商平台,42,【27届校招】算法策略工程师(A92648)
+货拉拉,logistics,known,同城货运平台,41,内容安全运营
+TCL实业,hw,known,电子制造,36,项目管理
+欣旺达,hw,known,锂电池制造,28,人力资源专员-总部职能-深圳(J21916)
+农夫山泉,life,known,饮用水/饮料,25,设计（品牌设计）
+康明斯,hw,known,发动机制造,21,AutoSAR 通信软件工程师
+Joyin,ecom,inferred,样例岗位指向外贸/贸易,20,独立站运营管培生(A14244)
+Garena,game,known,东南亚游戏发行商,18,【2027届校招】客户端开发工程师
+淘宝闪购,ecom,known,阿里即时零售,16,算法工程师-多模态AIGC
+拼多多集团-PDD,ecom,known,电商平台,15,2027届设计管培生（上海）
+ZURU,hw,known,玩具制造,14,助理机械工程师 （产品研发）(001812)
+百草味,life,known,休闲食品,14,【27届校招】品牌营销
+伯恩光学,hw,known,光学玻璃制造,14,储备机械设备工程师(J13158)
+明朝万达,internet,known,数据安全软件,13,数据库高级研究员（研发中心）
+CVTE,hw,known,视源电子/硬件制造,13,硬件技术支持工程师
+熙华,health,known,临床研究 CRO,11,临床统计编程专员（SP）
+乐信集团,fin,known,分期乐/金融科技,11,产品策划岗（校招）
+BIGO,internet,known,直播/短视频平台,11,【2027届校园招聘】C++开发工程师（登录）
+东方金信,internet,known,大数据基础软件,10,Java 开发工程师
+毕马威中国,service,known,四大会计师事务所,10,25/26 IT Audit-Guangzhou
+平安人寿,fin,known,综合金融集团,10,NS管培生（前端开发）
+英特尔,hw,known,半导体,10,AI 软件开发工程师
+搜狐,internet,known,门户/互联网媒体,10,【2027】大模型算法工程师-【引力计划】人才专项
+儒意电影,game,known,影视文娱,10,产品经理(J10676)
+Flow++,internet,known,网络设备软件,9,网络设备开发工程师（校招）-北京
+知乎,internet,known,问答内容社区,9,用户产品经理（27届）
+埃森哲,service,known,管理咨询,9,Finance: AI-Native Analyst Program
+创世纪,hw,known,数控机床制造,9,MES工程师
+广东海大中山容海,life,known,水产/农业（海大集团）,8,水产养殖技术工程师
+亘美,life,known,纺织面料,8,面料开发
+合兴集团,hw,known,电子/包装制造,8,电控工程师
+科美,hw,known,制造（冲压工艺）,8,冲压工艺工程师助理
+清研精准,internet,known,工业软件,8,C#软件工程师
+法雷奥,hw,known,汽车零部件,8,软件工程实习生（可转正）
+北森,internet,known,HR SaaS,8,【2027届校招】- HR软件CSM经理
+友邦人寿,fin,known,保险,8,管理培训生-战略发展部
+华阳集团,hw,known,汽车电子制造,8,模具设计工程师
+阿斯利康,health,known,制药,8,研发培训生项目-北京
+北京阿香,life,known,餐饮连锁（阿香米线）,7,餐厅助理
+中国平安,fin,known,综合金融,7,人力资源助理【雇主品牌方向】
+中科宇航广州,hw,known,商业航天,7,项目专员
+中科昊芯,hw,known,芯片设计,6,处理器/SoC前端设计工程师
+宽温,hw,known,EDA 软件/芯片,6,EDA软件设计工程师
+宜宾锂宝,hw,known,锂电材料,6,设备技术
+中证信用,fin,known,信用评级/征信,6,项目岗（校招）
+中国平安人寿,fin,known,综合金融,6,产品经理
+中电环境,hw,known,环保装备,6,安全工程师
+百度,internet,known,搜索/AI 平台,6,百度2026校园招聘-产品体验设计师(交互)
+Siemens Healthineers,health,known,医疗影像设备,6,西门子医疗-CT软件工程师（开发运维与系统部署）
+雅培,health,known,医疗健康,6,技术菁英管培生（质量/研发）
+神州数码,internet,known,IT 分销与云服务,6,26届校招-集团英才-AI智能体开发(J22187)
+创金合信,fin,known,基金管理,6,估值核算岗（基金运营部）
+科锐国际,service,known,人力资源,6,软件开发工程师
+启源芯动力,hw,known,新能源重卡换电,6,商务支持
+宝时得,hw,known,电动工具制造,6,2027应届生-知识产权工程师
+因诺资产,fin,known,资产管理,6,校招大模型应用开发工程师
+NIO蔚来,hw,known,新能源汽车,6,校招-远程支持及智能诊断工程师
+美控自动化,hw,known,工业自动化,5,产品工程师
+瓴钛,hw,known,IC 设计,5,模拟/射频IC设计工程师
+德希尼布能源中国,hw,inferred,公司名含制造/硬件词,5,助理设备设计工程师
+拜耳,health,known,制药/生命科学,5,生产设备管理工程师
+中审众环,service,known,会计师事务所,5,北京分所-经理(J10479)
+欧莱雅,life,known,化妆品,5,2026 欧莱雅（中国）管理培训生 - 欧莱雅中国信息技术 IT
+百济神州,health,known,生物医药,5,实体瘤市场部管理培训生（MJ021325）
+必维,service,inferred,检验认证机构（Bureau Veritas）,5,检验员（机械）
+Vista看天下,game,known,新闻传媒,5,Vista看天下微信内容编辑
+雪川农业,life,known,农业种植,5,体系管培生（农业技术方向）(J10915)
+山东医工,health,known,医疗器械,4,CT软件研发工程师
+四维时代,internet,known,数字孪生/三维重建,4,ue4开发
+北极雄芯,hw,known,芯片设计,4,数字芯片后端工程师
+乐从钢铁世界,hw,inferred,公司名含制造/硬件词,4,客户服务
+光田技研,hw,known,精密制造,4,机械工程师助理
+银河电力,hw,inferred,公司名含制造/硬件词,4,测试工程师
+Agora Space,internet,known,实时音视频,4,Javascript 开发工程师
+HOTO,hw,inferred,样例岗位指向硬件/制造,4,自控设计工程师
+江西司太立,health,known,原料药/化工制药,4,设备工程师
+科工钢构,hw,inferred,公司名含制造/硬件词,4,安全管理岗
+去哪儿旅行,internet,known,在线旅行平台,4,AI应用开发工程师（客户端开发）(A14522)
+营养工厂,ecom,inferred,样例岗位指向电商运营,4,电商产品运营管培生（27秋招）
+金山世游,game,known,金山游戏业务,4,市场创意策划（27届校招）
+云南顺丰,logistics,known,快递物流,4,物流运营岗
+高盟新材,hw,known,化工新材料,3,高级研发工程师
+新希望服务,realestate,known,物业服务,3,工程技术岗
+生涯探照灯,edu,known,生涯教育,3,心理和生涯产品经理
+华润置地广州公司,realestate,known,地产开发,3,百匠新人-建筑设计
+顺丰速运,logistics,known,快递物流,3,营运资源储备干部
+新智领道,service,inferred,样例岗位指向专业服务,3,数据咨询顾问
+儒拉玛特,hw,known,工业装配设备,3,项目工程师
+MDPI,service,inferred,样例岗位指向专业服务,3,英文学术期刊助理编辑
+小黑盒,game,known,游戏社区,3,iOS客户端开发工程师
+中电华瑞,hw,known,军工电子,3,硬件工程师
+安徽康明斯ACPL,hw,known,发动机制造,3,IT系统工程师
+龙之杰,hw,known,康复设备制造,3,助理硬件工程师
+上海联风,hw,known,工业气体设备,3,管道设计工程师
+德诚集团,hw,known,制造,3,3D建模师
+万物云,realestate,known,物业服务,3,管培生-财务管理
+中联五洲,realestate,inferred,样例岗位指向地产建筑,3,工程造价咨询助理
+永钢资源,hw,inferred,公司名含制造/硬件词,3,大宗商品研究员（量化方向）
+平安普惠,fin,known,信贷,3,信贷经理
+瀚湄,hw,inferred,样例岗位指向硬件/制造,3,助理结构/机械工程师
+瓴雁投资,fin,known,投资,3,业务助理
+衍盛中国,fin,inferred,样例岗位指向金融交易,3,交易助理（执行交易）
+西门子能源,hw,known,工业/医疗技术,3,燃气轮机技术支持工程师
+凯丰投资,fin,known,私募基金,3,固收研究员(A230733)
+辛恩励,logistics,inferred,样例岗位指向物流,3,供应链管理专员(A228111)
+欧摩威中国,hw,known,汽车电子,3,硬件技术支持专员
+博世中国,hw,known,汽车零部件/工业技术,3,智能家居测试开发工程师(27届校招)_BCSC
+思百达物联,internet,known,物联网,3,算法工程师
+茉莉数科集团,internet,inferred,公司名含科技/软件词,3,采购专员
+爱猎游,game,inferred,样例岗位指向游戏文娱,3,游戏音效
+乐刻运动,life,known,连锁健身,3,2027届储备区域经理管培生(base 成都)(A69104)
+奥萌尼,game,inferred,样例岗位指向游戏文娱,3,FY27-角色原画（Q版）-校招方向(A158479)
+绿普惠,service,known,碳减排服务,3,碳排放管理师
+四峰投资,fin,inferred,公司名含金融词,2,招商助理
+智拓视界,hw,known,结构光/3D 视觉,2,结构光算法工程师
+渔美康集团,life,known,水产养殖,2,水产养殖研发工程师
+FMTS,health,inferred,样例岗位指向医疗健康,2,医院驻场服务工程师-湖南
+Nreal,hw,known,AR 眼镜硬件,2,SLAM算法工程师
+indemind,hw,known,SLAM 机器人视觉,2,SLAM算法工程师（视觉/激光）
+珀金埃尔默,health,known,生命科学仪器,2,Service Sales
+百奥智汇,health,known,生物信息/单细胞,2,生物信息科学家（项目科学家）
+优护优家,life,inferred,日化护理（理化检验为质检岗）,2,理化检验
+希毅医学,health,inferred,公司名含医疗健康词,2,全球项目助理
+北京乾诚有义,service,inferred,样例岗位指向专业服务,2,财税咨询客服
+泰康人寿,fin,known,保险,2,客户经理
+罗尔斯罗伊斯,hw,known,航空发动机,2,Manufacturing Engineer - External Supply Chain
+Arcadis,service,known,工程咨询,2,GPM-储备项目经理
+新东方,edu,known,教育培训,2,课程顾问
+泰豪军工集团,hw,known,军工电子/装备,2,复合材料工程师
+佰以达,ecom,inferred,样例岗位指向外贸/贸易,2,外贸助理
+盛诺一家,health,inferred,样例岗位指向医疗健康,2,临床医学顾问
+比邻星光,hw,known,光学设计,2,System Optical Design Engineer  系统光学设计工程师
+中富康数显,hw,known,光学显示,2,光学工程师
+英科再生,hw,known,再生材料制造,2,电气研发工程师
+伟创力,hw,known,电子代工制造,2,硬件设计工程师
+思力阳光,service,inferred,样例岗位指向专业服务,2,文案策划
+中科创达,internet,known,智能操作系统软件,2,C/C++开发工程师(A3302)
+航天科工微电院,hw,known,航天军工,2,软件工程师
+中建六局绿建,realestate,known,建筑工程,2,技术研发岗
+运城制版集团,hw,known,制版制造,2,采购专员
+上海外商投资协会,service,inferred,公司名为协会/研究机构,2,管理培训生（外商投资贸易）
+中和应泰,fin,known,金融服务,2,客户经理
+上海新宇箴诚,hw,inferred,样例岗位指向硬件/制造,2,电气设计工程师助理
+美克生能源,hw,inferred,公司名含制造/硬件词,2,Java开发工程师
+上海高驰进出口有限公司,ecom,inferred,公司名含电商/贸易词,2,项目助理
+上海星禾晖,game,inferred,样例岗位指向游戏文娱,2,短视频编导
+小红书,internet,known,内容社区平台,2,小红书2025校园招聘（非技术提前批）
+新希望金科,life,known,农牧食品集团,2,贷中信贷分析
+汇智（中国）,hw,known,新能源汽车服务,2,新能源汽车方向产业助理
+众安智慧生活,realestate,known,物业服务,2,财务管理岗
+正和恒基,realestate,known,地产,2,项目管理部 预算员
+妍丽化妆品(中国)有限公司,ecom,known,化妆品零售,2,储备店长
+领益智造,hw,known,精密制造,2,供应商管理管培生
+中国人寿河南分公司,fin,known,保险,2,金融产品经理
+广康生化,health,known,生物制药,2,质量管培生
+万德易通,internet,known,工业软件,2,工业软件JAVA开发工程师
+齐鑫辉事务所,fin,inferred,样例岗位指向金融,2,审计助理
+东久新宜,realestate,known,产业园运营,2,基金管理岗
+元图互动,game,known,游戏发行,2,海外社媒剪辑【26届校招岗】
+INTalent · 英德仕,service,inferred,样例岗位指向专业服务,2,助理/猎头顾问
+诺亚控股,fin,known,财富管理,2,AI人才专项上海场(2026.6.5)
+深圳湾实验室,health,known,生物医药研究,2,药物化学/多肽平台-研究助理
+银联商务,fin,known,支付/银行卡收单,2,市场营销客户经理（徐州）
+益普索,service,known,市场研究,2,定量研究员
+天府宇宙线研究中心,service,inferred,公司名为协会/研究机构,2,3D可视化工程师（UE5+Houdini方向）
+晟之威,service,inferred,样例岗位指向专业服务,2,招聘岗管理培训生
+飞象星球,edu,known,学而思旗下教育科技,2,UX交互设计
+顺丰速运有限公司,logistics,known,快递物流,2,经营管理岗（储备网点负责人）
+洛书投资,fin,known,量化私募,2,量化研究员（成都）
+伊顿,hw,known,电气设备制造,2,采购专员
+京东,ecom,known,电商/零售平台,2,客服运营
+同道猎聘集团,service,known,招聘平台,2,【2027秋招】大客户顾问
+星宇航控,hw,known,航天控制,2,LabVIEW开发
+学知知行,edu,inferred,样例岗位指向教育培训,2,班主任助理
+GREY,service,known,广告营销,2,初级文案 - 汽车
+华源电力,hw,inferred,公司名含制造/硬件词,2,新能源生产运维岗(J10150)
+Unichi,life,known,保健品,2,Digital Marketing Specialist （TikTok）
+华润万象生活,realestate,known,商业物业,2,万象生-营运岗
+龙湖冠寓,realestate,known,地产/物业,2,龙湖冠寓-冠寓绽放生（冠寓运营官）
+华威科,hw,known,触觉传感器,2,触觉仿真算法工程师
+水羊国际,ecom,known,美妆电商,2,分销客户运营-万里计划(A253326)
+广联达,internet,known,建筑行业软件,2,解决方案销售工程师
+哇哦互联,internet,inferred,公司名含科技/软件词,2,客户经理
+立白凯晟控股,hw,known,日化制造,2,财资管理岗
+TESLA-特斯拉,hw,known,新能源汽车,2,2027届-物流运营管培生-上海
+芯原,hw,known,芯片 IP,2,财务专员
+上海三渡,game,known,平面/创意设计,2,平面设计
+Eclipse Trading,fin,known,量化交易,2,"Low Latency Developer-C++, 2027 intake, Shanghai"
+山西西柚婚礼,life,inferred,样例岗位指向生活服务,1,婚礼策划师
+小微金服公司,fin,inferred,公司名含金融词,1,客户服务岗
+正邦作物,life,known,农牧业,1,产品研发工程师助理
+APUS,internet,known,浏览器/移动工具,1,浏览器内核研发
+隆平高科-亚华水稻事业部,life,known,种业,1,区域营销助理
+panosim,internet,known,仿真软件,1,解决方案应用工程师
+中旅移民,service,known,移民服务,1,英语客服
+珠海东方瑞云资产管理有限公司,fin,inferred,公司名含金融词,1,产品融资经理
+明度智云,internet,known,制药数字化软件,1,立库规划助理
+壹粒谷仓,ecom,known,食品零售,1,商品助理
+MetaStar元能星泰,internet,known,数字孪生软件,1,数字孪生解决方案专员
+亨斯迈,hw,known,化工材料,1,一致性工程师
+固德威,hw,known,光伏逆变器制造,1,投标助理
+金科服务,realestate,known,物业服务,1,客服助理-大连
+泛涵投资,fin,known,私募基金,1,量化交易员助理
+志霖法律,service,inferred,公司名含专业服务词,1,律师助理
+致大尽微,internet,known,Rust/WASM 软件,1,Rust或WASM软件工程师
+北京伽芬玛,fin,inferred,样例岗位指向金融,1,金融客户经理
+速特篮球,edu,inferred,样例岗位指向教育培训,1,课程顾问
+牧原集团,life,known,生猪养殖,1,设备工程师
+华丰动力,hw,known,发动机制造,1,国贸专员/外贸业务员
+多维视通,hw,inferred,样例岗位指向硬件/制造,1,图像算法工程师
+华润双鹤慢病事业部,health,known,制药,1,市场部-市场推广专员
+博泰数码,hw,inferred,样例岗位指向硬件/制造,1,机械设计储备
+吴卓济南,fin,inferred,样例岗位指向金融,1,银行信用卡客服
+浙江化工,hw,inferred,公司名含制造/硬件词,1,外贸市场经理（医药化工）
+中儒恒泰,realestate,inferred,样例岗位指向地产建筑,1,F+EPC项目事业部
+烽火超微,hw,known,通信设备,1,售前经理
+交银施罗德,fin,known,基金管理,1,系统开发工程师（毕业生）
+钱大妈,ecom,known,生鲜零售,1,商业策略管理培训生
+易众化工,hw,inferred,公司名含制造/硬件词,1,业务助理
+中太海事,logistics,known,海事服务,1,助理设备工程师
+时佳,ecom,inferred,样例岗位指向外贸/贸易,1,外贸跟单助理可转正
+都烁,edu,inferred,样例岗位指向教育培训,1,小初各科老师
+广州驭邦,logistics,inferred,样例岗位指向物流,1,海外仓储（英语）
+车来了,internet,known,公交出行 App,1,管培生-B端产品
+绵阳逸品装饰装修工程有限公司,realestate,inferred,公司名含地产建筑词,1,实习室内设计师（助理设计师）
+福商泽九江,service,inferred,样例岗位指向专业服务,1,会计助理
+锦绣科学园,realestate,known,产业园区,1,会务专员
+粤民投,fin,inferred,样例岗位指向金融交易,1,SN6881投研助理
+上交大新材研,edu,known,上海交大新材料研究院,1,科研助理
+在田环境,hw,known,环保技术,1,环保研发工程师
+百诺,game,inferred,样例岗位指向游戏文娱,1,摄影剪辑
+奥艺术AOART,game,inferred,样例岗位指向游戏文娱,1,摄影后期制作
+中国纺织出版社,game,known,出版传媒,1,图书策划编辑
+天艺铭禾,game,inferred,样例岗位指向游戏文娱,1,影视文案策划
+秦皇岛正大有限公司,life,known,农牧食品（正大集团）,1,正大集团未来领导者项目管培生（FLP）
+中国泛海,fin,known,投资集团,1,董监办助理
+中航国际,hw,known,航空工业,1,招标项目助理——工程招标
+西子联合工程,hw,known,电梯/制造,1,土建设计
+德国安联集团,fin,known,保险,1,人事助理
+奥咨达,health,known,医疗器械 CRO,1,临床研究助理CTA
+朗盟,health,inferred,样例岗位指向医疗健康,1,项目经理（生物医学）
+津冠纸品,ecom,inferred,样例岗位指向外贸/贸易,1,外贸专员
+钉子塑业,ecom,inferred,样例岗位指向外贸/贸易,1,跟单助理
+采埃孚,hw,known,汽车零部件,1,物流订单监控员
+正泰国际,hw,known,电气设备制造,1,海外区域财务助理
+天思品汇,game,known,新媒体,1,新媒体专员
+易碳数科,service,known,碳管理咨询,1,技术培训生（碳排放管理、LCA方向）
+楚天华通,hw,inferred,样例岗位指向硬件/制造,1,工艺工程师
+日置上海,hw,known,测量仪器制造,1,仪器工程师
+校友会,service,known,社会组织,1,秘书长助理
+健顺投资,fin,inferred,公司名含金融词,1,商品研究员
+希乐仑,life,known,食品,1,食品法规专员
+优卡化学,hw,inferred,公司名含制造/硬件词,1,生产及仓储专员
+中城远大,hw,known,光伏系统,1,光伏系统工程师
+泉州桃李面包有限公司,life,known,烘焙食品,1,食品质量管理员
+桃李面包,life,known,烘焙食品,1,质量管理员
+隐居乡里,life,known,民宿/乡村文旅,1,管理培训生
+爱秀素质成长中心,edu,known,素质教育,1,课程顾问
+太二酸菜鱼,life,known,餐饮连锁,1,优才管培生（餐饮管理方向）
+Timeplus,internet,known,流式数据库软件,1,后端开发工程师C++
+TaskforceConsultancy,service,known,咨询,1,客户专员
+仁宝电脑(成都)有限公司,hw,known,电子代工制造,1,研发软体应用工程师 (RD-SA)
+RINA,service,known,船级社/检验认证,1,项目协调员
+福斯中国,hw,known,润滑油/化工,1,C&B Assistant 薪酬福利助理
+安平静电,hw,inferred,样例岗位指向硬件/制造,1,结构工程师助理
+上海百折,hw,inferred,样例岗位指向硬件/制造,1,机械设计助理
+中骏世邦泰和,realestate,known,地产/物业,1,项目管理培训生
+上海飞奥,hw,inferred,样例岗位指向硬件/制造,1,机械设计工程师
+吾执投资,fin,inferred,公司名含金融词,1,量化数据岗
+自仪院,service,inferred,样例岗位指向专业服务,1,智能制造咨询工程师
+ROSSIGNOL,hw,known,体育用品制造,1,商品助理
+恒昌利通,fin,inferred,样例岗位指向金融,1,管培生（人力、法务、市场品牌、金融管理等）
+长毛兔,game,inferred,样例岗位指向游戏文娱,1,游戏客服
+宽投资产,fin,known,资产管理,1,数据开发工程师
+上海嘉顿,hw,known,电气自动化,1,电气自动化设计
+中建方圆,realestate,known,建筑工程,1,工程管理岗
+龙昊通航集团,logistics,known,通用航空,1,综合管理岗位
+上海圣尧,hw,inferred,样例岗位指向硬件/制造,1,CAE仿真分析工程师
+佛吉亚,hw,known,汽车零部件,1,项目物流管培生
+科大讯飞,internet,known,智能语音/AI,1,人力资源助理
+进出口协会,service,inferred,公司名为协会/研究机构,1,项目专员
+中电湘江,hw,known,电子装备,1,售后服务工程师(西部）
+七化建,realestate,known,化工建设,1,工程技术/工程管理岗
+歆勒机电,hw,known,机电制造,1,助理电子技术工程师
+圣德医养集团,health,known,医养/养老,1,管理培训生（储备院长助理）
+BHI,service,inferred,样例岗位指向专业服务,1,助理咨询师
+城盾隧安,realestate,inferred,样例岗位指向地产建筑,1,工程管理岗（技术员）
+国金金属网,ecom,known,金属电商,1,商务助理
+江西顺丰,logistics,known,快递物流,1,经营管理储备干部
+青岛昊宇重工,hw,known,重工制造,1,市场营销部-业务助理
+卓缪,service,inferred,样例岗位指向专业服务,1,葡萄牙语编辑
+武汉梦想时代,internet,known,企业微信软件推广,1,腾讯企业微信软件推广
+温州顺丰,logistics,known,快递物流,1,经营管理储备干部（区域主管）
+顺丰公司,logistics,known,快递物流,1,经营管理储备干部
+小鸭嘎嘎,life,known,可持续生活,1,可持续项目助理
+北辰写字楼,realestate,known,地产/会展,1,行政专员
+格桑花,service,inferred,样例岗位指向专业服务,1,新媒体文案
+万洋智慧运营集团,realestate,known,产业园运营,1,人事助理
+依斯瑞尔集团,edu,known,培训,1,培训助理
+亳州古井贡酒合肥分公司,life,known,白酒,1,人事专员
+得力集团有限公司,hw,known,文具制造,1,外贸专员
+万宝盛华,service,known,人力资源,1,化工外企经销商管理岗
+CTR——消费者指数,service,known,市场研究,1,快消品定量研究分析员
+小海豚,service,inferred,样例岗位指向专业服务,1,儿童咨询师助理
+灵图互动,game,inferred,样例岗位指向游戏文娱,1,初级Unity 3D研发工程师
+乐融致新,internet,known,互联网电视,1,前端开发工程师
+HEREidea,game,known,创意设计,1,海报设计师
+中纺检测,service,known,检测服务,1,检测工程师
+日立电梯,hw,known,电机/制造,1,电气设计工程师
+e-Jade,game,inferred,样例岗位指向游戏文娱,1,短视频编剧
+深圳幸福感,game,known,新媒体营销,1,微信营销
+海发宝诚,fin,known,融资租赁,1,2026届管培生-客户经理（民消西南华南）
+北京衔远有限公司,internet,known,NLP 算法,1,NLP算法工程师
+杭州华色含光,game,inferred,样例岗位指向游戏文娱,1,摄影剪辑
+航天拓扑,hw,inferred,公司名含制造/硬件词,1,Java开发工程师
+乐瑞资产,fin,inferred,公司名含金融词,1,信用研究员
+雅迪,hw,known,电动车制造,1,校园大使招募
+华录智达,internet,known,交通智能化软件,1,软件开发工程师
+大唐线缆,hw,known,线缆制造,1,营销助理
+小飞玛,fin,inferred,样例岗位指向金融交易,1,融资顾问
+Vistra卓佳,service,known,企业服务,1,会计助理
+唐纳森,hw,known,过滤设备制造,1,Outbound Calling Prospecting Specialist
+米檬口腔,health,inferred,公司名含医疗健康词,1,新媒体客服口腔
+广州长贝,edu,inferred,样例岗位指向教育培训,1,课程顾问
+IRY,ecom,inferred,样例岗位指向电商运营,1,电商助理（无夜班+不打电话）
+上海嘉来景观工程,realestate,inferred,公司名含地产建筑词,1,人力资源助理/专员
+佰胜企业,fin,inferred,样例岗位指向金融,1,信用卡风控员
+稳博投资,fin,known,量化私募,1,量化开发工程师
+卡特彼勒,hw,known,工程机械,1,精益专员
+MICHAEL KORS,life,known,奢侈品/服装,1,"Jimmy Choo - EC Coordinator, ROA (粵語)"
+天扬君合税务师事务所,service,inferred,公司名含专业服务词,1,审计助理
+攀成德,service,inferred,样例岗位指向专业服务,1,助理咨询师
+卡游,game,known,集换式卡牌,1,KAYO International Trainee
+好未来,edu,known,教育（学而思）,1,学而思素养教师（科学思维／人文创作／国际素养）
+盐课堂,edu,known,在线教育,1,学习管理师（可转正）
+美家到家,ecom,inferred,样例岗位指向电商运营,1,小红书运营（实习生）
+高新建投,realestate,known,城建投资,1,应届毕业生（社区运营官）
+陕鼓集团,hw,known,鼓风机/能源装备,1,管理类
+智柔操作,hw,known,具身智能机器人,1,具身智能工程师（应届生）
+泰州迅博,ecom,inferred,样例岗位指向电商运营,1,阿里巴巴(泰州渠道）电商顾问
+鑫豪瑞,service,known,企业服务,1,招聘专员
+味全,life,known,食品饮料,1,研发工程师-发酵方向(J12632)
+中财进宝,fin,known,金融服务,1,项目助理
+脉脉,internet,known,职场社交平台,1,社区运营校招（商业化方向）
+旁门左道PPT,game,inferred,样例岗位指向游戏文娱,1,视频剪辑
+inLike.top,service,inferred,样例岗位指向专业服务,1,猎头顾问助理
+伙伴云,internet,known,企业云软件,1,测试工程师
+雀巢中国,life,known,食品饮料,1,雀巢(上海)-太太乐- 财务专员/助理
+芝麻编程,edu,known,少儿编程教育,1,C++算法教学管培生/助教校招
+美达斯家居,ecom,inferred,样例岗位指向电商运营,1,电商客服
+ThinkWriteSpeak,edu,known,语言教育,1,课程顾问
+东方丝路,game,known,文化传媒,1,产品助理（管培生）
+中国人寿,fin,known,保险,1,售后服务专员
+米我创芯,hw,known,芯片设计,1,Sales Operation
+外研社,edu,known,外语教育出版,1,英文数字编辑（课程研发方向）
+恒信永利,logistics,inferred,样例岗位指向物流,1,物流专员
+云瀚时代,internet,known,通信技术,1,通信测试包住可0基础
+美图公司,internet,known,影像软件/平台,1,泰国市场增长运营实习生
+迈塔兰斯,hw,known,超透镜光学,1,超透镜设计工程师
+中山创投,fin,known,创业投资,1,投资经理岗
+万标检测,ecom,inferred,样例岗位指向电商运营,1,跨境电商服务专员
+海南五山秀,game,known,文化传媒,1,营销专员
+国科锐宇,hw,known,显示技术,1,前端显控工程师
+兴利源信,fin,inferred,样例岗位指向金融,1,银行客服（入职五险一金）
+释宣公关,service,inferred,公司名含专业服务词,1,客户助理AAE
+启微,edu,inferred,样例岗位指向教育培训,1,课程销售
+Simba Events,game,known,视频制作,1,短视频制作
+格林电工,hw,known,电气制造,1,财务助理
+靖羽公关,service,inferred,公司名含专业服务词,1,设计助理
+江环环保,hw,known,环保设备,1,机械设计师
+深圳鸿之汇,fin,inferred,样例岗位指向金融,1,金融助理/深圳福田车公庙
+青岛鸿晟瑞源,game,inferred,样例岗位指向游戏文娱,1,剪辑师
+新光世界,internet,known,数据标注/AI 训练,1,数据标注/AI训练师
+朗姿韩亚资管,fin,inferred,样例岗位指向金融,1,基金产品岗
+英思智创,internet,known,AI 算力服务,1,市场推广-AI算力服务
+广州维德,internet,known,通信技术,1,吉林通信技术工程师
+影石Insta360,hw,known,全景相机硬件,1,电商运营-2026校招
+味驰集团,life,known,食品,1,渠道专员
+途牛旅游网,internet,known,在线旅行平台,1,旅游产品校招生
+永旺广东,ecom,known,零售超市,1,永旺广东2027届管理培训生
+Raecho,ecom,inferred,样例岗位指向电商运营,1,国际电商外贸销售
+缪斯映画,life,inferred,样例岗位指向生活服务,1,婚礼影像助理 / 培养型摄像
+卡尔动力（KargoBot）,hw,known,自动驾驶货运,1,自动驾驶货运安全专员-27届校招提前批
+Savills 第一太平戴维斯,service,known,房地产服务,1,董事总经理助理（业务拓展方向）
+正定私募,fin,known,私募基金,1,销售支持
+历峰,life,known,奢侈品,1,Ambassador (Contractor)
+亨通高压,hw,known,光缆/电缆制造,1,高压直流电缆研发工程师（博士）
+德勤全球交付中心,service,known,四大会计师事务所,1,需求分析顾问
+奥美,service,known,广告营销,1,Designer 设计师-无锡
+恒泰硕,hw,known,仓储机器人,1,仓储机器人实施运维工程师
+中国四达,service,known,人力资源服务,1,投资运营专员
+北京银建投资公司,fin,inferred,公司名含金融词,1,市场营销专员
+宁港,fin,inferred,样例岗位指向金融,1,财富管理培训生计划
+盈商通,ecom,inferred,样例岗位指向电商运营,1,电商运营
+StoneX,fin,known,金融交易服务,1,北京办公室助理
+瀚亚投资,fin,inferred,公司名含金融词,1,营销支持专员
+BST,logistics,known,跨境物流,1,跨境电商物流销售员
+绿城中国华中区域公司,realestate,known,地产开发,1,【2027】华中公司精装修设计岗同道人（武汉）(J23624)
+恒俊(海口江东新区),service,inferred,样例岗位指向专业服务,1,咨询调研专员
+橘子水,game,inferred,样例岗位指向游戏文娱,1,短剧编剧（校招）
+幸汇智远,hw,known,新能源汽车服务,1,亚马逊运营助理
+芬尼克兹节能设备,ecom,inferred,样例岗位指向外贸/贸易,1,海外销售工程师
+云想智合,ecom,inferred,样例岗位指向电商运营,1,新媒体运营
+北京凯读投资,fin,inferred,公司名含金融词,1,凯读2027届管培生-市场/数据/法务/财务/HR方向 - 有转正机会
+上海微纳,hw,known,科学仪器,1,应用工程师
+坤灵智慧,ecom,inferred,样例岗位指向电商运营,1,招商运营
+留仁资产,fin,inferred,公司名含金融词,1,管理培训生(中后台方向-财务、运营、渠道、人事)
+元气森林,life,known,饮料,1,前沿部署工程师(FDE)-27届校招需实习(A181961)
+Aon COFCO,fin,known,保险经纪,1,大型商业风险业务（财产险）客户助理
+苏州健客,health,known,医药电商/健康管理,1,健康管理师
+永安国富,fin,known,期货,1,大宗商品研究员
+红海无限,game,known,游戏,1,游戏策划
+逐光星图,game,inferred,样例岗位指向游戏文娱,1,弹幕游戏互动主播
+乐有家控股集团,realestate,known,房产中介,1,市场/营销高储；管理后备
+威乐普,hw,inferred,样例岗位指向硬件/制造,1,储备助理机械工程师
+亿统金投资,fin,inferred,公司名含金融词,1,董事长助理
+星弈游,game,inferred,样例岗位指向游戏文娱,1,游戏测试
+龙湖集团,realestate,known,地产/物业,1,冠寓经营管理仕官生
+独角兽,game,inferred,样例岗位指向游戏文娱,1,游戏动作设计
+See Saw Strategies,service,known,海外营销咨询,1,海外运营达人 Influencer Relations Coordinator
+燕山AI,internet,inferred,公司名含科技/软件词,1,AI后端开发（实习期拿正式工资+周末双休）
+虚拟动力,service,inferred,样例岗位指向专业服务,1,招聘专员
+星屿鹿,ecom,inferred,样例岗位指向电商运营,1,新媒体运营助理
+尚郡投资,fin,inferred,公司名含金融词,1,期货量化策略运维与优化专员
+佛山中辰,ecom,inferred,样例岗位指向外贸/贸易,1,外贸业务助理
+美丽中国支教项目,edu,known,教育公益,1,2027级支教项目老师
+纳米维景集团,health,known,医疗影像,1,算法工程师
+思宇MedTech,health,known,医疗器械,1,医疗器械新媒体编辑
+江南布衣,life,known,服装,1,定向培训生（服装设计）
+斯伦贝谢,hw,known,油田服务,1,2027校招-软件研发岗
+优达诺,game,inferred,样例岗位指向游戏文娱,1,【不打杂·真做项目】AI短剧编导 | 高底薪+提成·不搞无效加班自驱者来
+国家骨科临床中心,health,known,医疗机构,1,医学仿真分析岗
+平凡投资,fin,inferred,公司名含金融词,1,综合行政专员
+绿洲生态,life,known,生态农业,1,总经理助理
+EXPRESS,ecom,inferred,样例岗位指向电商运营,1,网店运营兼客服
+博衍未来,game,inferred,样例岗位指向游戏文娱,1,视频编辑
+安可服装工作室,life,inferred,公司名含生活服务/农业词,1,客服专员
+长江钢管,hw,inferred,公司名含制造/硬件词,1,金属材料技术储备干部
+华泰财险,fin,known,保险,1,合规管理岗
+芜湖摇钱树,life,known,本地生活服务,1,本地向导
+通鼎互联,internet,inferred,公司名含科技/软件词,1,投资经理—硬科技&人工智能方向（base上海）
+车与时光,ecom,inferred,样例岗位指向电商运营,1,新媒体运营
+上海妙富云,hw,inferred,样例岗位指向硬件/制造,1,汽车内外饰结构设计工程师(可接纳零基础/转行者)
+科勒,hw,known,卫浴制造,1,Program Management
+英沣特,internet,known,运维服务,1,运维工程师
+北京脑中心,health,known,脑科学研究,1,具身智能算法工程师（脑机接口方向）
+Hitachi Astemo,hw,known,汽车零部件,1,HR（学习发展方向）
+一忻科仪,hw,known,科学仪器,1,总经理助理
+佰润国际商务深圳有限公司,ecom,inferred,公司名含电商/贸易词,1,财富策划专员
+皮爸爸,ecom,inferred,样例岗位指向电商运营,1,小红书运营
+Swie Robotics,hw,known,工业机器人,1,工业设计师
+常州合域,ecom,inferred,样例岗位指向电商运营,1,出海电商运营助理（实习可转正，也开放应届生全职加入）
+联众医学,health,known,医学服务,1,平面设计助理
+合斯满,ecom,inferred,样例岗位指向电商运营,1,【应届生校招】电商运营专员（A.O.史密斯电商-合斯满）
+龙湖集团华中公司,realestate,known,地产/物业,1,用户运营仕官生
+大都会人寿,fin,known,保险,1,HR项目支持专员(外包)
+极验验证,internet,known,行为验证 SaaS,1,解决方案工程师
+人民科创,fin,known,科创投资,1,硬科技&人工智能-投资经理（上海）
+上海桂犇,ecom,inferred,样例岗位指向外贸/贸易,1,外贸业务助理 / 外贸管培生（2027届校招）
+暴米花,game,known,电竞/设计,1,3D设计师电竞舞美执行设计
+平安租赁,fin,known,融资租赁,1,27届储备客户经理-金融对公
+KornFerry 光辉国际,service,known,高管猎头,1,Associate Recruiter 招聘专员
+葡萄城,internet,known,开发控件/软件,1,软件研发（面向应届生）
+虚实相学 V & R Learning,service,known,咨询培训,1,业务开发专员 Business Development Specialist
+李宁客利客匹克球馆,life,known,体育用品,1,场馆运营管理岗

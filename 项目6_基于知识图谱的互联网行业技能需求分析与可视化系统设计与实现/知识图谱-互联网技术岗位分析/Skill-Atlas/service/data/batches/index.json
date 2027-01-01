@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "batch_20270101_231630_a32d8c",
+    "source": "shixiseng_live",
+    "started_at": "2027-01-01T23:15:30",
+    "finished_at": "2027-01-01T23:16:30",
+    "target": 5,
+    "total": 5,
+    "stats": {
+      "requested": 5,
+      "keywords": 12,
+      "list_fetched": 20,
+      "unique": 5,
+      "detail_ok": 5,
+      "kept": 5,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 5
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 20 条，uuid 去重 5，详情成功 5，清洗后 5 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2024Q1",
+      "2024Q2",
+      "2025Q2",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        5
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        5
+      ],
+      [
+        "后端",
+        3
+      ],
+      [
+        "MySQL",
+        2
+      ],
+      [
+        "Javascript",
+        2
+      ],
+      [
+        "软件开发",
+        2
+      ],
+      [
+        "云计算",
+        1
+      ],
+      [
+        "系统架构",
+        1
+      ],
+      [
+        "系统集成",
+        1
+      ]
+    ],
+    "file": "batch_20270101_231630_a32d8c.json"
+  },
+  {
+    "id": "batch_20261212_230356_341c34",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-12T23:03:45",
+    "finished_at": "2026-12-12T23:03:56",
+    "target": 30,
+    "total": 30,
+    "stats": {
+      "requested": 30,
+      "keywords": 12,
+      "list_fetched": 40,
+      "unique": 30,
+      "detail_ok": 30,
+      "kept": 30,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 20,
+        "Python": 10
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 40 条，uuid 去重 30，详情成功 30，清洗后 30 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        27
+      ],
+      [
+        "fe",
+        2
+      ],
+      [
+        "pm",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        19
+      ],
+      [
+        "MySQL",
+        14
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "后端",
+        9
+      ],
+      [
+        "Spring Boot",
+        8
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "SQL",
+        7
+      ],
+      [
+        "C++",
+        6
+      ]
+    ],
+    "file": "batch_20261212_230356_341c34.json"
+  },
+  {
+    "id": "batch_20261212_215214_9752fd",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-12T21:52:03",
+    "finished_at": "2026-12-12T21:52:14",
+    "target": 30,
+    "total": 30,
+    "stats": {
+      "requested": 30,
+      "keywords": 12,
+      "list_fetched": 40,
+      "unique": 30,
+      "detail_ok": 30,
+      "kept": 30,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 20,
+        "Python": 10
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 40 条，uuid 去重 30，详情成功 30，清洗后 30 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        27
+      ],
+      [
+        "fe",
+        2
+      ],
+      [
+        "pm",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        19
+      ],
+      [
+        "MySQL",
+        14
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "后端",
+        9
+      ],
+      [
+        "Spring Boot",
+        8
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "SQL",
+        7
+      ],
+      [
+        "C++",
+        6
+      ]
+    ],
+    "file": "batch_20261212_215214_9752fd.json"
+  },
+  {
+    "id": "batch_20261212_214845_cd552c",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-12T21:48:35",
+    "finished_at": "2026-12-12T21:48:45",
+    "target": 30,
+    "total": 30,
+    "stats": {
+      "requested": 30,
+      "keywords": 12,
+      "list_fetched": 40,
+      "unique": 30,
+      "detail_ok": 30,
+      "kept": 30,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 20,
+        "Python": 10
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 40 条，uuid 去重 30，详情成功 30，清洗后 30 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        27
+      ],
+      [
+        "fe",
+        2
+      ],
+      [
+        "pm",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        19
+      ],
+      [
+        "MySQL",
+        14
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "后端",
+        9
+      ],
+      [
+        "Spring Boot",
+        8
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "SQL",
+        7
+      ],
+      [
+        "C++",
+        6
+      ]
+    ],
+    "file": "batch_20261212_214845_cd552c.json"
+  },
+  {
+    "id": "batch_20261212_214829_f8bb90",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-12T21:48:18",
+    "finished_at": "2026-12-12T21:48:29",
+    "target": 30,
+    "total": 30,
+    "stats": {
+      "requested": 30,
+      "keywords": 12,
+      "list_fetched": 40,
+      "unique": 30,
+      "detail_ok": 30,
+      "kept": 30,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 20,
+        "Python": 10
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 40 条，uuid 去重 30，详情成功 30，清洗后 30 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        27
+      ],
+      [
+        "fe",
+        2
+      ],
+      [
+        "pm",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        19
+      ],
+      [
+        "MySQL",
+        14
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "后端",
+        9
+      ],
+      [
+        "Spring Boot",
+        8
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "SQL",
+        7
+      ],
+      [
+        "C++",
+        6
+      ]
+    ],
+    "file": "batch_20261212_214829_f8bb90.json"
+  },
+  {
+    "id": "batch_20261212_214202_5a0120",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-12T21:41:52",
+    "finished_at": "2026-12-12T21:42:02",
+    "target": 30,
+    "total": 30,
+    "stats": {
+      "requested": 30,
+      "keywords": 12,
+      "list_fetched": 40,
+      "unique": 30,
+      "detail_ok": 30,
+      "kept": 30,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 20,
+        "Python": 10
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 40 条，uuid 去重 30，详情成功 30，清洗后 30 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        27
+      ],
+      [
+        "fe",
+        2
+      ],
+      [
+        "pm",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        19
+      ],
+      [
+        "MySQL",
+        14
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "后端",
+        9
+      ],
+      [
+        "Spring Boot",
+        8
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "SQL",
+        7
+      ],
+      [
+        "C++",
+        6
+      ]
+    ],
+    "file": "batch_20261212_214202_5a0120.json"
+  },
+  {
+    "id": "batch_20261212_175401_779814",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-12T17:53:48",
+    "finished_at": "2026-12-12T17:54:01",
+    "target": 30,
+    "total": 30,
+    "stats": {
+      "requested": 30,
+      "keywords": 12,
+      "list_fetched": 40,
+      "unique": 30,
+      "detail_ok": 30,
+      "kept": 30,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 20,
+        "Python": 10
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 40 条，uuid 去重 30，详情成功 30，清洗后 30 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        27
+      ],
+      [
+        "fe",
+        2
+      ],
+      [
+        "pm",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        19
+      ],
+      [
+        "MySQL",
+        14
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "后端",
+        9
+      ],
+      [
+        "Spring Boot",
+        8
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "SQL",
+        7
+      ],
+      [
+        "C++",
+        6
+      ]
+    ],
+    "file": "batch_20261212_175401_779814.json"
+  },
+  {
+    "id": "batch_20261210_061607_ac971d",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-10T06:16:06",
+    "finished_at": "2026-12-10T06:16:07",
+    "target": 3,
+    "total": 3,
+    "stats": {
+      "requested": 3,
+      "keywords": 12,
+      "list_fetched": 20,
+      "unique": 3,
+      "detail_ok": 3,
+      "kept": 3,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 3
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 20 条，uuid 去重 3，详情成功 3，清洗后 3 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2024Q2",
+      "2025Q2",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        3
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        3
+      ],
+      [
+        "后端",
+        3
+      ],
+      [
+        "MySQL",
+        2
+      ],
+      [
+        "Spring Boot",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "C++",
+        1
+      ],
+      [
+        "Javascript",
+        1
+      ],
+      [
+        "云计算",
+        1
+      ]
+    ],
+    "file": "batch_20261210_061607_ac971d.json"
+  },
+  {
+    "id": "batch_20261210_061105_d33916",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-10T06:11:03",
+    "finished_at": "2026-12-10T06:11:05",
+    "target": 4,
+    "total": 4,
+    "stats": {
+      "requested": 4,
+      "keywords": 12,
+      "list_fetched": 20,
+      "unique": 4,
+      "detail_ok": 4,
+      "kept": 4,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 4
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 20 条，uuid 去重 4，详情成功 4，清洗后 4 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2024Q2",
+      "2025Q2",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        4
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        4
+      ],
+      [
+        "后端",
+        3
+      ],
+      [
+        "C++",
+        2
+      ],
+      [
+        "MySQL",
+        2
+      ],
+      [
+        "Spring Boot",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "Javascript",
+        1
+      ],
+      [
+        "云计算",
+        1
+      ]
+    ],
+    "file": "batch_20261210_061105_d33916.json"
+  },
+  {
+    "id": "batch_20261210_061051_b6c0dc",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-10T06:10:49",
+    "finished_at": "2026-12-10T06:10:51",
+    "target": 5,
+    "total": 5,
+    "stats": {
+      "requested": 5,
+      "keywords": 12,
+      "list_fetched": 20,
+      "unique": 5,
+      "detail_ok": 5,
+      "kept": 5,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 5
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 20 条，uuid 去重 5，详情成功 5，清洗后 5 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2024Q1",
+      "2024Q2",
+      "2025Q2",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        5
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        5
+      ],
+      [
+        "后端",
+        3
+      ],
+      [
+        "MySQL",
+        3
+      ],
+      [
+        "Spring Boot",
+        2
+      ],
+      [
+        "C++",
+        2
+      ],
+      [
+        "Javascript",
+        2
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "云计算",
+        1
+      ]
+    ],
+    "file": "batch_20261210_061051_b6c0dc.json"
+  },
+  {
+    "id": "batch_20261210_060851_aed8eb",
+    "source": "shixiseng_live",
+    "started_at": "2026-12-10T06:08:49",
+    "finished_at": "2026-12-10T06:08:51",
+    "target": 6,
+    "total": 6,
+    "stats": {
+      "requested": 6,
+      "keywords": 12,
+      "list_fetched": 20,
+      "unique": 6,
+      "detail_ok": 6,
+      "kept": 6,
+      "filtered": 0,
+      "errors": 0,
+      "keyword_breakdown": {
+        "Java": 6
+      }
+    },
+    "message": "实习僧互联网IT校招完成：关键词 12 个，列表 20 条，uuid 去重 6，详情成功 6，清洗后 6 条（过滤 0，异常 0）。含产品/运营/技术岗，已排除实习岗。",
+    "keywords": [
+      "Java",
+      "Python",
+      "前端",
+      "后端",
+      "测试",
+      "运维",
+      "算法",
+      "数据分析",
+      "产品经理",
+      "运营",
+      "Golang",
+      "C++"
+    ],
+    "quarters": [
+      "2024Q1",
+      "2024Q2",
+      "2025Q2",
+      "2026Q4"
+    ],
+    "top_positions": [
+      [
+        "be",
+        6
+      ]
+    ],
+    "top_skills": [
+      [
+        "Java",
+        6
+      ],
+      [
+        "后端",
+        4
+      ],
+      [
+        "MySQL",
+        3
+      ],
+      [
+        "Spring Boot",
+        2
+      ],
+      [
+        "C++",
+        2
+      ],
+      [
+        "Javascript",
+        2
+      ],
+      [
+        "软件开发",
+        2
+      ],
+      [
+        "Python",
+        1
+      ]
+    ],
+    "file": "batch_20261210_060851_aed8eb.json"
+  }
+]

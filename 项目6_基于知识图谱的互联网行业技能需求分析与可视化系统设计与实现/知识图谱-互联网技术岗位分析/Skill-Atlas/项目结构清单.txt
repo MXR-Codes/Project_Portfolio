@@ -1,0 +1,65 @@
+Skill Atlas 项目打包 · 2026-12-10 09:48
+================================================================
+运行方式：解压后进入 Skill-Atlas 目录，执行 python service/server.py，
+          浏览器访问 http://127.0.0.1:8765/（file:// 双击无法调用爬取/AI 接口）。
+环境配置：service/.env.local（含真实 API Key）未打包；请复制
+          service/.env.local.example 为 .env.local 并填入自己的硅基流动 Key。
+
+【前端】    prototype.html、data/seed.js
+【后端】    service/ — server.py / crawler.py / llm.py / skill_dict.json
+【环境与启动】.gitignore、service/.env.local.example、service/启动爬取服务.bat、service/README.md
+【数据层】  data.xlsx、data_final.xlsx、etl/out/*.json、service/data/batches/*.json
+            （项目无 .db/.sqlite，JSON 即当前存储方案）
+【ETL】     etl/*.py、company_industry.csv、清洗与归一化规范.md
+【备份】    backups/（10 个历史版本 + 备份索引.txt，不参与运行）
+
+未打包（缓存/私密/工具数据）：.workbuddy/、.playwright-cli/、__pycache__/、
+                              *.pyc、service/srv.log、service/.env.local
+
+================================================================
+文件清单（共 45 个）：
+  .gitignore                                                             0.1 KB
+  backups/data/seed.js.bak-14x18-20261210                                6.59 MB
+  backups/data/seed.js.bak-before-adminfields-20261210                   3.09 MB
+  backups/data/seed.js.bak-month-20261210                                3.04 MB
+  backups/data/seed.js.bak-quarter-20261210                              2.99 MB
+  backups/data/seed.js.bak-realdata-7x11-20261210                        2.56 MB
+  backups/data/seed.js.bak-synthetic-20261210                            27.4 KB
+  backups/etl/jobs_final.json.bak-before-adminfields-20261210            4.72 MB
+  backups/prototype.html.bak-before-realdata-20261210                    236.3 KB
+  backups/prototype.html.bak-before-seed                                 255.8 KB
+  backups/prototype.html.bak-before-trendzoom-20261210                   248.4 KB
+  backups/备份索引.txt                                                       1.4 KB
+  data.xlsx                                                              3.34 MB
+  data/seed.js                                                           7.32 MB
+  data_final.xlsx                                                        3.80 MB
+  etl/build_company_whitelist.py                                         26.1 KB
+  etl/build_seed.py                                                      19.0 KB
+  etl/build_seed_final.py                                                25.5 KB
+  etl/company_industry.csv                                               34.6 KB
+  etl/import_data.py                                                     25.3 KB
+  etl/out/import_report.json                                             4.4 KB
+  etl/out/industry_review.csv                                            11.2 KB
+  etl/out/jobs_clean.json                                                5.59 MB
+  etl/out/jobs_final.json                                                8.66 MB
+  etl/out/jobs_frontend.json                                             4.27 MB
+  etl/out/unresolved.csv                                                 71.0 KB
+  etl/清洗与归一化规范.md                                                        40.7 KB
+  prototype.html                                                         291.1 KB
+  service/.env.local.example                                             0.5 KB
+  service/README.md                                                      4.4 KB
+  service/crawler.py                                                     15.5 KB
+  service/data/batches/batch_20261210_060851_aed8eb.json                 10.1 KB
+  service/data/batches/batch_20261210_061051_b6c0dc.json                 8.1 KB
+  service/data/batches/batch_20261210_061105_d33916.json                 6.8 KB
+  service/data/batches/batch_20261210_061134_ee1a99.json                 52.4 KB
+  service/data/batches/batch_20261210_061154_c37e56.json                 52.4 KB
+  service/data/batches/batch_20261210_061607_ac971d.json                 5.2 KB
+  service/data/batches/batch_20261210_061711_9201fc.json                 52.4 KB
+  service/data/batches/batch_20261210_085914_10198a.json                 52.4 KB
+  service/data/batches/batch_20261210_091056_928913.json                 52.4 KB
+  service/data/batches/index.json                                        14.8 KB
+  service/llm.py                                                         6.2 KB
+  service/server.py                                                      12.4 KB
+  service/skill_dict.json                                                6.2 KB
+  service/启动爬取服务.bat                                                     0.2 KB
